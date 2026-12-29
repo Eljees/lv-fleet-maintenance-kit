@@ -1,0 +1,26 @@
+{
+  "fleet_scope": ["Toyota Land Cruiser 70 Series", "Toyota Hilux", "Toyota Prado"],
+  "categories": [
+    {
+      "system": "Manual Transmission",
+      "symptom": "Gear lever stuck in Reverse, immovable even with engine off",
+      "checks": [
+        "Inspect shifter boot, console trim, and retainer for physical obstruction",
+        "Verify transfer case is not bound/loaded (try slight rocking in neutral clutch state)",
+        "Check clutch hydraulics (master/slave cylinder fluid level and travel)",
+        "Lift shifter assembly and inspect reverse shift rail and interlock pins",
+        "If still locked, drop gearbox to inspect bent shift forks or seized reverse idler"
+      ]
+    },
+    {
+      "system": "Electrical / Charging",
+      "symptom": "Hard start or low battery voltage on shift start",
+      "checks": [
+        "Measure resting battery voltage (target >= 12.6V)",
+        "Test alternator output under load (target 13.8V - 14.4V)",
+        "Inspect earth straps and battery terminal corrosion",
+        "Run parasitic draw test with ignition off"
+      ]
+    }
+  ]
+}
